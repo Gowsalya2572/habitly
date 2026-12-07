@@ -1,12 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habitly</title>
+
+    <meta name="description" content="Habitly - Build better habits that stick.">
+
+    <title>Habitly | Build habits that stick</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+   
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-    <h1>Habitly</h1>
-    <h2>Gowsalya M</h2>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="brand">
+                <h1>
+                    Habitly<span class="brand-dot">.</span>
+                </h1>
+                <p class="current-date">
+                    Monday, 7 December 2026
+                </p>
+            </div>
+            <div class="header-icon">
+                ☀️
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="summary-section">
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <h2>3/5</h2>
+                    <p>Done today</p>
+                </article>
+
+                <article class="stat-card">
+                    <h2>7 days</h2>
+                    <p>Best streak</p>
+                </article>
+
+                <article class="stat-card">
+                    <h2>86%</h2>
+                    <p>Week rate</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="habits-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your habits</h2>
+                </div>
+            </div>
+
+            <div class="habits-grid">
+                <article class="habit-card completed">
+                    <div class="habit-info">
+                        <div class="habit-icon">
+                            💧
+                        </div>
+                        <div class="habit-details">
+                            <h3>Drink Water</h3>
+                            <p class="streak">
+                                🔥 12 day streak
+                            </p>
+                        </div>
+                        <button
+                            class="remove-btn"
+                            type="button"
+                            aria-label="Remove Drink Water"
+                        >
+                            🗑
+                        </button>
+                    </div>
+                    <button class="complete-btn done" type="button">
+                        <span class="check-icon">
+                            ✓
+                        </span>
+                        Done today
+                    </button>
+                </article>
+
+                <article class="habit-card completed">
+                    <div class="habit-info">
+                        <div class="habit-icon">
+                            📚
+                        </div>
+                        <div class="habit-details">
+                            <h3>Read 20 Pages</h3>
+                            <p class="streak">
+                                🔥 7 day streak
+                            </p>
+                        </div>
+                        <button
+                            class="remove-btn"
+                            type="button"
+                            aria-label="Remove Read 20 Pages"
+                        >
+                            🗑
+                        </button>
+                    </div>
+                    <button class="complete-btn done" type="button">
+                        <span class="check-icon">
+                            ✓
+                        </span>
+                        Done today
+                    </button>
+                </article>
+
+                <article class="habit-card">
+                    <div class="habit-info">
+                        <div class="habit-icon">
+                            🏃
+                        </div>
+                        <div class="habit-details">
+                            <h3>Morning Run</h3>
+
+                            <p class="streak">
+                                🔥 4 day streak
+                            </p>
+                        </div>
+                        <button
+                            class="remove-btn"
+                            type="button"
+                            aria-label="Remove Morning Run"
+                        >
+                            🗑
+                        </button>
+                    </div>
+                    <button class="complete-btn pending" type="button">
+                        <span class="pending-icon"></span>
+                        Mark as done
+                    </button>
+                </article>
+
+                <article class="habit-card completed">
+                    <div class="habit-info">
+                        <div class="habit-icon">
+                            🧘
+                        </div>
+                        <div class="habit-details">
+                            <h3>Meditate</h3>
+                            <p class="streak">
+                                🔥 3 day streak
+                            </p>
+                        </div>
+                        <button
+                            class="remove-btn"
+                            type="button"
+                            aria-label="Remove Meditate"
+                        >
+                            🗑
+                        </button>
+                    </div>
+                    <button class="complete-btn done" type="button">
+                        <span class="check-icon">
+                            ✓
+                        </span>
+                        Done today
+                    </button>
+                </article>
+
+                <article class="habit-card">
+                    <div class="habit-info">
+                        <div class="habit-icon">
+                            💻
+                        </div>
+                        <div class="habit-details">
+                            <h3>Code for 1 Hour</h3>
+                            <p class="streak">
+                                🔥 3 day streak
+                            </p>
+                        </div>
+                        <button
+                            class="remove-btn"
+                            type="button"
+                            aria-label="Remove Code for 1 Hour"
+                        >
+                            🗑
+                        </button>
+                    </div>
+
+
+                    <button class="complete-btn pending" type="button">
+                        <span class="pending-icon"></span>
+                        Mark as done
+                    </button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>
+                Built with the CodGen Frontend Internship |
+                <a
+                    href="https://codgen.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    codgen.in
+                </a>
+            </p>
+            <a href="#" class="reset-link">
+                Reset demo data
+            </a>
+        </div>
+    </footer>
+
 </body>
+
 </html>
