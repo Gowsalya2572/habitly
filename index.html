@@ -39,25 +39,58 @@
     </header>
 
     <main class="main-container">
+
+        <section class="quote-section">
+            <h2 id="dailyQuote">Loading your daily motivation...</h2>
+            <p id="quoteAuthor"></p>
+        </section>
+
         <section class="summary-section">
             <div class="stats-grid">
 
                 <article class="stat-card">
-                    <h2>3/5</h2>
+                    <h2 id="completedHabits">0</h2>
                     <p>Done today</p>
                 </article>
 
                 <article class="stat-card">
-                    <h2>7 days</h2>
+                    <h2 id="bestStreak">0 days</h2>
                     <p>Best streak</p>
                 </article>
 
                 <article class="stat-card">
-                    <h2>86%</h2>
+                    <h2 id="completionRate">0%</h2>
                     <p>Week rate</p>
                 </article>
             </div>
         </section>
+        
+        <section class="add-habit-section">
+    <h2>Add a habit</h2>
+
+    <form id="habitForm" class="habit-form">
+        <input
+            type="text"
+            id="habitInput"
+            placeholder="e.g. Stretch for 10 minutes"
+            maxlength="40"
+            required
+        >
+
+        <button type="submit">Add habit</button>
+    </form>
+
+    <div class="emoji-selector" id="emojiSelector">
+        <button type="button" class="emoji-btn active" data-emoji="💧">💧</button>
+        <button type="button" class="emoji-btn" data-emoji="📚">📚</button>
+        <button type="button" class="emoji-btn" data-emoji="🏃">🏃</button>
+        <button type="button" class="emoji-btn" data-emoji="🧘">🧘</button>
+        <button type="button" class="emoji-btn" data-emoji="💻">💻</button>
+        <button type="button" class="emoji-btn" data-emoji="🥗">🥗</button>
+        <button type="button" class="emoji-btn" data-emoji="😴">😴</button>
+        <button type="button" class="emoji-btn" data-emoji="✍️">✍️</button>
+    </div>
+</section>
 
         <section class="habits-section">
 
@@ -67,140 +100,7 @@
                 </div>
             </div>
 
-            <div class="habits-grid">
-                <article class="habit-card completed">
-                    <div class="habit-info">
-                        <div class="habit-icon">
-                            💧
-                        </div>
-                        <div class="habit-details">
-                            <h3>Drink Water</h3>
-                            <p class="streak">
-                                🔥 12 day streak
-                            </p>
-                        </div>
-                        <button
-                            class="remove-btn"
-                            type="button"
-                            aria-label="Remove Drink Water"
-                        >
-                            🗑
-                        </button>
-                    </div>
-                    <button class="complete-btn done" type="button">
-                        <span class="check-icon">
-                            ✓
-                        </span>
-                        Done today
-                    </button>
-                </article>
-
-                <article class="habit-card completed">
-                    <div class="habit-info">
-                        <div class="habit-icon">
-                            📚
-                        </div>
-                        <div class="habit-details">
-                            <h3>Read 20 Pages</h3>
-                            <p class="streak">
-                                🔥 7 day streak
-                            </p>
-                        </div>
-                        <button
-                            class="remove-btn"
-                            type="button"
-                            aria-label="Remove Read 20 Pages"
-                        >
-                            🗑
-                        </button>
-                    </div>
-                    <button class="complete-btn done" type="button">
-                        <span class="check-icon">
-                            ✓
-                        </span>
-                        Done today
-                    </button>
-                </article>
-
-                <article class="habit-card">
-                    <div class="habit-info">
-                        <div class="habit-icon">
-                            🏃
-                        </div>
-                        <div class="habit-details">
-                            <h3>Morning Run</h3>
-
-                            <p class="streak">
-                                🔥 4 day streak
-                            </p>
-                        </div>
-                        <button
-                            class="remove-btn"
-                            type="button"
-                            aria-label="Remove Morning Run"
-                        >
-                            🗑
-                        </button>
-                    </div>
-                    <button class="complete-btn pending" type="button">
-                        <span class="pending-icon"></span>
-                        Mark as done
-                    </button>
-                </article>
-
-                <article class="habit-card completed">
-                    <div class="habit-info">
-                        <div class="habit-icon">
-                            🧘
-                        </div>
-                        <div class="habit-details">
-                            <h3>Meditate</h3>
-                            <p class="streak">
-                                🔥 3 day streak
-                            </p>
-                        </div>
-                        <button
-                            class="remove-btn"
-                            type="button"
-                            aria-label="Remove Meditate"
-                        >
-                            🗑
-                        </button>
-                    </div>
-                    <button class="complete-btn done" type="button">
-                        <span class="check-icon">
-                            ✓
-                        </span>
-                        Done today
-                    </button>
-                </article>
-
-                <article class="habit-card">
-                    <div class="habit-info">
-                        <div class="habit-icon">
-                            💻
-                        </div>
-                        <div class="habit-details">
-                            <h3>Code for 1 Hour</h3>
-                            <p class="streak">
-                                🔥 3 day streak
-                            </p>
-                        </div>
-                        <button
-                            class="remove-btn"
-                            type="button"
-                            aria-label="Remove Code for 1 Hour"
-                        >
-                            🗑
-                        </button>
-                    </div>
-
-
-                    <button class="complete-btn pending" type="button">
-                        <span class="pending-icon"></span>
-                        Mark as done
-                    </button>
-                </article>
+            <div class="habits-grid" id="habitsGrid">
             </div>
         </section>
     </main>
@@ -222,7 +122,7 @@
             </a>
         </div>
     </footer>
-
+ <script src="./script.js"></script>
 </body>
 
 </html>
